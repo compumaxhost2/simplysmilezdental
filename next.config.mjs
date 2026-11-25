@@ -8,6 +8,7 @@ const nextConfig = {
     return [
       { source: '/index.html', destination: '/', permanent: true },
       { source: '/about.html', destination: '/about', permanent: true },
+      { source: '/about.php', destination: '/about', permanent: true },
       { source: '/all-services.html', destination: '/all-services', permanent: true },
       { source: '/services', destination: '/all-services', permanent: true },
       { source: '/composite.html', destination: '/services/composite-fillings', permanent: true },
