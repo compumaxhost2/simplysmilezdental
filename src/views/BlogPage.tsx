@@ -16,7 +16,7 @@ export default function BlogPage() {
       excerpt: "Explore clear aligners for teens in Hyderabad. Discover Invisalign Teen and aesthetic alternatives to traditional braces at Simply Smilez Dental, Shaikpet.",
       readTime: "6 min read",
       author: "Simply Smilez Dental",
-      image: "/images/clear-aligners-for-teens-hyderabad.jpg",
+      image: "/images/clear-aligners-for-teens-hyderabad.webp",
       date: "December 1, 2026"
     },
     {
@@ -43,7 +43,7 @@ export default function BlogPage() {
       excerpt: "Explore Invisalign options for adults, teens, and kids in Hyderabad. Learn how clear aligners work, treatment costs, benefits, and expert care by Dr. Ankush Kumar.",
       readTime: "7 min read",
       author: "Dr. Ankush Kumar",
-      image: "/images/invisalign-near-me-hyderabad.jpg",
+      image: "/images/invisalign-near-me-hyderabad.webp",
       date: "November 9, 2026"
     },
     {
@@ -52,7 +52,7 @@ export default function BlogPage() {
       excerpt: "Learn what the best age is for your child's first orthodontic evaluation, signs they may need braces, Invisalign First vs traditional braces, and treatment costs in Hyderabad.",
       readTime: "6 min read",
       author: "Dr. Susheel Kumar",
-      image: "/images/kids-braces-hyderabad-thumbnail.jpg",
+      image: "/images/kids-braces-hyderabad-thumbnail.webp",
       date: "October 26, 2026"
     },
     {
@@ -61,7 +61,7 @@ export default function BlogPage() {
       excerpt: "Wondering whether your child needs braces or clear aligners? Learn about Invisalign First, the ideal age to start, benefits, treatment costs, and expert orthodontic care.",
       readTime: "6 min read",
       author: "Dr. Susheel Kumar",
-      image: "/images/invisalign-aligners-for-kids-hyderabad.jpg",
+      image: "/images/invisalign-aligners-for-kids-hyderabad.webp",
       date: "October 16, 2026"
     }
   ];
@@ -111,6 +111,8 @@ export default function BlogPage() {
                     <img
                       src={post.image}
                       alt={post.title}
+                      loading={idx >= 2 ? 'lazy' : 'eager'}
+                      decoding="async"
                       className="w-100 h-100 blog-card-img"
                       style={{ objectFit: 'cover', transition: 'transform 0.3s ease' }}
                     />

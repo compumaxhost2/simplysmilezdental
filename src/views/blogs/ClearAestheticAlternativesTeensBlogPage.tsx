@@ -101,7 +101,7 @@ export default function ClearAestheticAlternativesTeensBlogPage() {
               {/* Featured Image */}
               <div className="mb-4 rounded overflow-hidden shadow-sm bg-light text-center">
                 <img
-                  src="/images/clear-aligners-for-teens-hyderabad.jpg"
+                  src="/images/clear-aligners-for-teens-hyderabad.webp"
                   alt="Clear Aligners for Teens in Hyderabad | Dr. Susheel Kumar at Simply Smilez Dental"
                   className="img-fluid w-100"
                   style={{ maxHeight: '600px', objectFit: 'contain' }}
