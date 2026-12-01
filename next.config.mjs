@@ -4,6 +4,9 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  experimental: {
+    agentUpgrade: 'security',
+  },
   async redirects() {
     return [
       { source: '/index.html', destination: '/', permanent: true },
