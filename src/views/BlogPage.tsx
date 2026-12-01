@@ -11,13 +11,22 @@ export default function BlogPage() {
 
   const blogPosts = [
     {
+      title: "Who Near Me Specializes in Clear, Aesthetic Alternatives to Traditional Braces for Teens?",
+      slug: "clear-aesthetic-alternatives-to-braces-for-teens-hyderabad",
+      excerpt: "Explore clear aligners for teens in Hyderabad. Discover Invisalign Teen and aesthetic alternatives to traditional braces at Simply Smilez Dental, Shaikpet.",
+      readTime: "6 min read",
+      author: "Simply Smilez Dental",
+      image: "/images/clear-aligners-for-teens-hyderabad.jpg",
+      date: "December 1, 2026"
+    },
+    {
       title: "How to Choose the Best Dental Clinic in Shaikpet, Hyderabad",
       slug: "best-dental-clinic-shaikpet-hyderabad",
       excerpt: "Find the best dental clinic in Shaikpet, Hyderabad. Learn what to consider regarding dentist qualifications, hygiene, technology, treatments, and costs.",
       readTime: "7 min read",
       author: "Simply Smilez Dental",
       image: "/images/dental-clinic-shaikpet-hyderabad.webp?v=2",
-      date: "Latest Guide"
+      date: "November 20, 2026"
     },
     {
       title: "Where Can I Find Pediatric Dentists Who Offer Invisalign Treatment?",
@@ -26,7 +35,7 @@ export default function BlogPage() {
       readTime: "6 min read",
       author: "Dr. Susheel & Dr. Ankush",
       image: "/images/pediatric-dentists-invisalign-treatment-hyderabad.webp",
-      date: "Featured"
+      date: "November 13, 2026"
     },
     {
       title: "Looking for Invisalign Near Me in Hyderabad? What to Know Before Treatment",
@@ -35,7 +44,7 @@ export default function BlogPage() {
       readTime: "7 min read",
       author: "Dr. Ankush Kumar",
       image: "/images/invisalign-near-me-hyderabad.jpg",
-      date: "Featured"
+      date: "November 9, 2026"
     },
     {
       title: "Best Age for Braces for Kids in Hyderabad: Early Orthodontic Checkups in Shaikpet, Manikonda & Tolichowki",
@@ -44,7 +53,7 @@ export default function BlogPage() {
       readTime: "6 min read",
       author: "Dr. Susheel Kumar",
       image: "/images/kids-braces-hyderabad-thumbnail.jpg",
-      date: "Featured"
+      date: "October 26, 2026"
     },
     {
       title: "Invisalign Aligners for Kids in Hyderabad: Benefits, Right Age, and Expert Care by Dr. Susheel Kumar",
@@ -53,7 +62,7 @@ export default function BlogPage() {
       readTime: "6 min read",
       author: "Dr. Susheel Kumar",
       image: "/images/invisalign-aligners-for-kids-hyderabad.jpg",
-      date: "Orthodontics"
+      date: "October 16, 2026"
     }
   ];
 
@@ -108,12 +117,15 @@ export default function BlogPage() {
                   </Link>
 
                   <div className="card-body p-4 d-flex flex-column text-left">
-                    <div className="d-flex align-items-center text-muted mb-2" style={{ fontSize: '13px' }}>
-                      <span className="mr-3">
+                    <div className="d-flex flex-wrap align-items-center text-muted mb-2" style={{ fontSize: '13px', gap: '8px 14px' }}>
+                      <span>
                         <i className="fa-solid fa-user-doctor mr-1 text-primary" style={{ marginRight: '4px' }}></i> {post.author}
                       </span>
                       <span>
                         <i className="fa-regular fa-clock mr-1 text-primary" style={{ marginRight: '4px' }}></i> {post.readTime}
+                      </span>
+                      <span>
+                        <i className="fa-regular fa-calendar-check mr-1 text-primary" style={{ marginRight: '4px' }}></i> {post.date}
                       </span>
                     </div>
 

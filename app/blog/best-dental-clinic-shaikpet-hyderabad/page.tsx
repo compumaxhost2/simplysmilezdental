@@ -89,6 +89,8 @@ const blogSchema = {
       "headline": "How to Choose the Best Dental Clinic in Shaikpet, Hyderabad",
       "description": "Discover how to select a reliable dental clinic in Shaikpet, Hyderabad. Explore dental treatments, qualifications, hygiene standards and patient care.",
       "image": "https://www.simplysmilezdental.in/wp-content/uploads/dental-clinic-shaikpet-hyderabad.jpg",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
       "keywords": [
         "Best Dental Clinic in Shaikpet, Hyderabad",
         "Trusted Dentist in Hyderabad",

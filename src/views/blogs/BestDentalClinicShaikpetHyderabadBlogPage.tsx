@@ -100,7 +100,7 @@ export default function BestDentalClinicShaikpetHyderabadBlogPage() {
                     <i className="fa-regular fa-clock mr-1" style={{ marginRight: '4px' }}></i> 7 min read
                   </span>
                   <span>
-                    <i className="fa-regular fa-calendar-check mr-1" style={{ marginRight: '4px' }}></i> Updated 2026
+                    <i className="fa-regular fa-calendar-check mr-1" style={{ marginRight: '4px' }}></i> November 20, 2026
                   </span>
                 </div>
               </header>
