@@ -16,7 +16,9 @@ interface HomePageProps {
 
 export default function HomePage({ onOpenServices }: HomePageProps) {
   useEffect(() => {
-    window.scrollTo(0, 0);
+    if (window.scrollY > 0) {
+      window.scrollTo(0, 0);
+    }
   }, []);
 
   return (

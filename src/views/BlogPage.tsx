@@ -5,7 +5,9 @@ import Link from '../components/Link';
 
 export default function BlogPage() {
   useEffect(() => {
-    window.scrollTo(0, 0);
+    if (window.scrollY > 0) {
+      window.scrollTo(0, 0);
+    }
     document.title = 'Dental Health Blog | Simply Smilez Dental Clinic Hyderabad';
   }, []);
 

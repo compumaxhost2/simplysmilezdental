@@ -6,6 +6,7 @@ const nextConfig = {
   },
   experimental: {
     agentUpgrade: 'security',
+    inlineCss: true,
   },
   async redirects() {
     return [
