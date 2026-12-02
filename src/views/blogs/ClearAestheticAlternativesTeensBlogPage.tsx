@@ -299,7 +299,7 @@ export default function ClearAestheticAlternativesTeensBlogPage() {
                   <Link to="/" style={{ color: '#0284c7', fontWeight: 600, textDecoration: 'underline' }}>Simply Smilez Dental Clinic, Shaikpet, Hyderabad</Link>, provides orthodontic treatment options for children, teenagers and adults. The clinic offers Invisalign Teen consultations and traditional orthodontic treatment options based on individual dental requirements.
                 </p>
                 <p style={{ fontSize: '16px', lineHeight: 1.7, color: '#334155' }}>
-                  The orthodontic team includes <strong><Link to="/doctor/dr-ankush-kumar" style={{ color: '#0284c7', textDecoration: 'underline' }}>Dr. Ankush Kumar, MDS</Link></strong> (Orthodontist and Invisalign Provider), who evaluates alignment concerns and helps patients understand their treatment options.
+                  The orthodontic team includes Dr. Ankush Kumar, MDS (Orthodontist and Invisalign Provider), who evaluates alignment concerns and helps patients understand their treatment options.
                 </p>
                 <p style={{ fontSize: '16px', lineHeight: 1.7, color: '#334155' }}>
                   At Simply Smilez Dental, the focus is on:
@@ -437,24 +437,7 @@ export default function ClearAestheticAlternativesTeensBlogPage() {
           {/* Right Sidebar */}
           <div className="col-lg-4 col-md-12 mt-4 mt-lg-0 text-left">
             <div className="sticky-top" style={{ top: 100 }}>
-              {/* Doctor 1 Card - Dr. Ankush */}
-              <div className="card border-0 shadow-sm mb-4" style={{ borderRadius: '16px', overflow: 'hidden' }}>
-                <img src="/images/ankush.webp" className="card-img-top" alt="Dr. Ankush Kumar MDS Orthodontist Hyderabad" />
-                <div className="card-body text-left p-4">
-                  <span className="badge badge-primary px-2 py-1 mb-2" style={{ backgroundColor: '#e0f2fe', color: '#0284c7', fontSize: '12px' }}>
-                    Orthodontist &amp; Implantologist
-                  </span>
-                  <h4 className="card-title font-weight-bold mb-1 text-left" style={{ color: '#0b2545' }}>Dr. Ankush Kumar</h4>
-                  <p className="card-text text-muted mb-3 text-left" style={{ fontSize: '14px' }}>
-                    BDS, MDS Orthodontics &amp; Dentofacial Orthopedics. Certified Invisalign Provider &amp; specialist in braces, clear aligners, and dental implants.
-                  </p>
-                  <Link to="/doctor/dr-ankush-kumar" className="btn btn-outline-primary btn-block font-weight-bold" style={{ borderRadius: '25px', fontSize: '14px' }}>
-                    View Profile
-                  </Link>
-                </div>
-              </div>
-
-              {/* Doctor 2 Card - Dr. Susheel */}
+              {/* Doctor Card - Dr. Susheel */}
               <div className="card border-0 shadow-sm mb-4" style={{ borderRadius: '16px', overflow: 'hidden' }}>
                 <img src="/images/susheel2.webp" className="card-img-top" alt="Dr. Susheel Kumar Pediatric Dentist Hyderabad" />
                 <div className="card-body text-left p-4">
