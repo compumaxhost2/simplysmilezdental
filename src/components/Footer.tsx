@@ -56,6 +56,26 @@ export default function Footer() {
                 <div className="col-6 pr-1">
                   <ul className="footer-links-list list-unstyled mb-0">
                     <li>
+                      <Link to="/services/invisalign-hyderabad">
+                        <i className="fa-solid fa-chevron-right link-arrow"></i> Invisalign (Adults)
+                      </Link>
+                    </li>
+                    <li>
+                      <Link to="/services/invisalign-teens-hyderabad">
+                        <i className="fa-solid fa-chevron-right link-arrow"></i> Invisalign for Teens
+                      </Link>
+                    </li>
+                    <li>
+                      <Link to="/services/invisalign-first-kids-hyderabad">
+                        <i className="fa-solid fa-chevron-right link-arrow"></i> Invisalign First (Kids)
+                      </Link>
+                    </li>
+                    <li>
+                      <Link to="/services/invisalign-first-crooked-crowded-teeth-bite">
+                        <i className="fa-solid fa-chevron-right link-arrow"></i> Kids Bite &amp; Crowding
+                      </Link>
+                    </li>
+                    <li>
                       <Link to="/services/braces">
                         <i className="fa-solid fa-chevron-right link-arrow"></i> Braces &amp; Invisalign
                       </Link>

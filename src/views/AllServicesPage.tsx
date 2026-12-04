@@ -14,6 +14,38 @@ interface ServiceCardItem {
 
 const allServicesList: ServiceCardItem[] = [
   {
+    title: "Invisalign in Hyderabad (Adults)",
+    category: "Clear Aligners",
+    image: "/images/invisalign-adults-hyderabad.webp",
+    alt: "Invisalign Clear Aligners for Adults in Hyderabad",
+    link: "/services/invisalign-hyderabad",
+    description: "Discreet, removable Invisalign clear aligners custom-planned for adults to straighten teeth comfortably without visible metal brackets."
+  },
+  {
+    title: "Invisalign for Teens",
+    category: "Teen Orthodontics",
+    image: "/images/invisalign-teens-hyderabad.webp",
+    alt: "Invisalign Teen Clear Aligners in Hyderabad",
+    link: "/services/invisalign-teens-hyderabad",
+    description: "Nearly invisible, removable clear aligners designed for teenagers to align teeth confidently without interrupting school or social life."
+  },
+  {
+    title: "Invisalign First for Kids",
+    category: "Pediatric Aligners",
+    image: "/images/invisalign-first-kids-hyderabad.webp",
+    alt: "Invisalign First for Kids in Hyderabad",
+    link: "/services/invisalign-first-kids-hyderabad",
+    description: "Gentle Phase 1 clear aligners for growing children (ages 6–10) to guide jaw development and create space for incoming permanent teeth."
+  },
+  {
+    title: "Invisalign First: Crooked, Crowded Teeth & Bite",
+    category: "Pediatric Aligners",
+    image: "/images/invisalign-first-crooked-crowded.webp",
+    alt: "Invisalign First for Crooked, Crowded Teeth and Bite Problems in Kids",
+    link: "/services/invisalign-first-crooked-crowded-teeth-bite",
+    description: "Targeted early clear aligner assessment and care for children with crooked teeth, crowding, spacing, and developing bite concerns."
+  },
+  {
     title: "Braces & Clear Aligners (Invisalign)",
     category: "Orthodontics & Aligners",
     image: "/images/braces.webp",

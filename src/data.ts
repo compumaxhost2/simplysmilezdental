@@ -31,6 +31,38 @@ export interface FAQItem {
 export const servicesData: ServiceItem[] = [
   {
     id: 1,
+    title: "Invisalign in Hyderabad (Adults)",
+    image: "/images/invisalign-adults-hyderabad.webp",
+    alt: "Invisalign Clear Aligners for Adults in Hyderabad",
+    link: "/services/invisalign-hyderabad",
+    description: "Discreet, custom-fitted Invisalign clear aligners for adults looking to straighten teeth comfortably without metal braces."
+  },
+  {
+    id: 2,
+    title: "Invisalign for Teens",
+    image: "/images/invisalign-teens-hyderabad.webp",
+    alt: "Invisalign Teen Clear Aligners in Hyderabad",
+    link: "/services/invisalign-teens-hyderabad",
+    description: "Nearly invisible, removable clear aligners tailored for teenagers to align teeth confidently with minimal lifestyle disruption."
+  },
+  {
+    id: 3,
+    title: "Invisalign First for Kids",
+    image: "/images/invisalign-first-kids-hyderabad.webp",
+    alt: "Invisalign First for Kids in Hyderabad",
+    link: "/services/invisalign-first-kids-hyderabad",
+    description: "Gentle Phase 1 clear aligners designed for growing children (ages 6–10) to guide jaw development and create space for permanent teeth."
+  },
+  {
+    id: 4,
+    title: "Invisalign First: Crooked & Crowded Teeth",
+    image: "/images/invisalign-first-crooked-crowded.webp",
+    alt: "Invisalign First for Crooked, Crowded Teeth & Bite Problems",
+    link: "/services/invisalign-first-crooked-crowded-teeth-bite",
+    description: "Targeted early aligner care for children with crooked teeth, crowding, spacing, and developing bite concerns."
+  },
+  {
+    id: 5,
     title: "Braces & Clear Aligners (Invisalign)",
     image: "/images/braces.webp",
     alt: "Braces & Clear Aligners (Invisalign)",
@@ -38,7 +70,7 @@ export const servicesData: ServiceItem[] = [
     description: "Straighten teeth discreetly with Invisalign clear aligners or traditional orthodontic braces."
   },
   {
-    id: 2,
+    id: 6,
     title: "Pediatric Dentistry",
     image: "/images/pedia2.webp",
     alt: "Pediatric Dentistry",
@@ -46,7 +78,7 @@ export const servicesData: ServiceItem[] = [
     description: "Gentle, comprehensive preventive and restorative dental care tailored for children and teenagers."
   },
   {
-    id: 3,
+    id: 7,
     title: "Dental Implants",
     image: "/images/dentalimp.webp",
     alt: "Dental Implants in Hyderabad",
@@ -54,7 +86,7 @@ export const servicesData: ServiceItem[] = [
     description: "Replace missing teeth with dental implants designed to restore function, comfort, and your natural smile."
   },
   {
-    id: 4,
+    id: 8,
     title: "Microscopic Root Canal Treatment",
     image: "/images/microscopic-rct.jpg",
     alt: "Microscopic Root Canal Treatment",
@@ -62,7 +94,7 @@ export const servicesData: ServiceItem[] = [
     description: "High-precision microscopic root canal treatment using surgical dental microscopes to eliminate deep infection and save your natural tooth."
   },
   {
-    id: 5,
+    id: 9,
     title: "Dental Crowns",
     image: "/images/crowns.webp",
     alt: "Dental Crowns",
@@ -70,7 +102,7 @@ export const servicesData: ServiceItem[] = [
     description: "Restore damaged or weakened teeth with durable crowns that improve strength, function and appearance."
   },
   {
-    id: 6,
+    id: 10,
     title: "Dental Veneers",
     image: "/images/veneers.webp",
     alt: "Dental Veneers",
@@ -78,7 +110,7 @@ export const servicesData: ServiceItem[] = [
     description: "Transform your smile with custom porcelain and composite veneers for suitable cosmetic cases."
   },
   {
-    id: 7,
+    id: 11,
     title: "Composite Fillings",
     image: "/images/composite.webp",
     alt: "Composite Fillings",
@@ -86,7 +118,7 @@ export const servicesData: ServiceItem[] = [
     description: "Tooth-coloured aesthetic fillings to repair cavities and restore damaged teeth invisibly."
   },
   {
-    id: 8,
+    id: 12,
     title: "Laser Teeth Whitening",
     image: "/images/laserteeth.webp",
     alt: "Laser Teeth Whitening",
@@ -94,7 +126,7 @@ export const servicesData: ServiceItem[] = [
     description: "Brighten your smile safely and effectively with professional laser teeth whitening treatments."
   },
   {
-    id: 9,
+    id: 13,
     title: "Laser Gum Surgery & Care",
     image: "/images/lasergum.webp",
     alt: "Laser Gum Surgery & Care",
@@ -102,7 +134,7 @@ export const servicesData: ServiceItem[] = [
     description: "Advanced laser treatment for periodontal gum problems, inflammation, infection, and gum re-contouring."
   },
   {
-    id: 10,
+    id: 14,
     title: "Wisdom Tooth Extractions",
     image: "/images/wisdom.webp",
     alt: "Wisdom Tooth Extractions",

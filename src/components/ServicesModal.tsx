@@ -10,6 +10,30 @@ interface ModalServiceItem {
 
 const modalServices: ModalServiceItem[] = [
   {
+    title: 'Invisalign in Hyderabad (Adults)',
+    desc: 'Discreet clear aligners for adults',
+    icon: 'fa-teeth-open',
+    path: '/services/invisalign-hyderabad'
+  },
+  {
+    title: 'Invisalign for Teens',
+    desc: 'Clear aligners tailored for teenagers',
+    icon: 'fa-teeth',
+    path: '/services/invisalign-teens-hyderabad'
+  },
+  {
+    title: 'Invisalign First for Kids',
+    desc: 'Early clear aligners for growing kids',
+    icon: 'fa-child',
+    path: '/services/invisalign-first-kids-hyderabad'
+  },
+  {
+    title: 'Invisalign First: Crooked & Bite Care',
+    desc: 'Crowding & early bite correction for kids',
+    icon: 'fa-smile',
+    path: '/services/invisalign-first-crooked-crowded-teeth-bite'
+  },
+  {
     title: 'Braces & Clear Aligners (Invisalign)',
     desc: 'Teeth straightening & clear aligners',
     icon: 'fa-teeth-open',
