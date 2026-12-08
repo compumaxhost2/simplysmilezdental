@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     'dentist Manikonda',
     'dentist Kondapur',
     'dentist Jubilee Hills',
-    'dentist Gachibow',
+    'dentist Gachibowli',
   ],
   alternates: {
     canonical: 'https://www.simplysmilezdental.in/',
