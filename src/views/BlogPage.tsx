@@ -13,6 +13,15 @@ export default function BlogPage() {
 
   const blogPosts = [
     {
+      title: "Importance of Regular Dental Checkups for Children: A Parent's Guide",
+      slug: "importance-of-regular-dental-checkups-for-children",
+      excerpt: "Discover the importance of regular dental checkups for children in Hyderabad. Learn about preventive pediatric dental care, cavity prevention, and healthy habits.",
+      readTime: "7 min read",
+      author: "Dr. Susheel Kumar",
+      image: "/images/childrens-dental-checkup-hyderabad.webp",
+      date: "December 9, 2026"
+    },
+    {
       title: "Who Near Me Specializes in Clear, Aesthetic Alternatives to Traditional Braces for Teens?",
       slug: "clear-aesthetic-alternatives-to-braces-for-teens-hyderabad",
       excerpt: "Explore clear aligners for teens in Hyderabad. Discover Invisalign Teen and aesthetic alternatives to traditional braces at Simply Smilez Dental, Shaikpet.",
