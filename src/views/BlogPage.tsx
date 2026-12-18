@@ -13,6 +13,15 @@ export default function BlogPage() {
 
   const blogPosts = [
     {
+      title: "Invisalign vs Braces in Hyderabad: Cost, Benefits, Treatment Time & Which Is Better for You?",
+      slug: "invisalign-vs-braces-hyderabad",
+      excerpt: "Comparing Invisalign vs braces in Hyderabad? Explore costs, benefits, treatment duration, and specialist care for adults, teens, and children.",
+      readTime: "8 min read",
+      author: "Dr. Susheel Kumar",
+      image: "/images/invisalign-vs-braces-hyderabad.webp",
+      date: "December 18, 2026"
+    },
+    {
       title: "Importance of Regular Dental Checkups for Children: A Parent's Guide",
       slug: "importance-of-regular-dental-checkups-for-children",
       excerpt: "Discover the importance of regular dental checkups for children in Hyderabad. Learn about preventive pediatric dental care, cavity prevention, and healthy habits.",
